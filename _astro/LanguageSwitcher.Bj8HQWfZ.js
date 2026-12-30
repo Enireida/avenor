@@ -1,0 +1,1 @@
+import{t as e}from"./LanguageSwitcher.BAua2-i4.js";export{e as default};
